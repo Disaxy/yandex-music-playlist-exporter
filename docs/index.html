@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yandex Music Playlist Exporter</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="heading">Yandex Music Playlist Exporter</h1>
+      <div aria-label="Language" id="languages">
+        <button type="button" lang="en" id="en" aria-pressed="true">English</button>
+        <button type="button" lang="ru" id="ru" aria-pressed="false">Русский</button>
+      </div>
+    </header>
+    <form id="form">
+      <label for="url" id="label">Public playlist link</label>
+      <div class="input-row">
+        <input id="url" type="url" maxlength="512" required placeholder="https://music.yandex.ru/…" autocomplete="off">
+        <button id="load">Preview tracks</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="result" aria-labelledby="title" hidden>
+      <h2 id="title"></h2>
+      <div class="downloads">
+        <button id="txt">Download TXT</button>
+        <button id="csv">Download CSV</button>
+      </div>
+      <ol id="tracks"></ol>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  font: 1rem/1.55 system-ui, sans-serif;
+  background: #151719;
+  color: #f8f8f4;
+}
+main { max-width: 46rem; margin: 8vh auto; padding: 0 1.25rem; }
+header { margin-bottom: 2rem; }
+h1 { font-size: clamp(1.8rem, 6vw, 3.25rem); line-height: 1.06; max-width: 17ch; }
+label { display: block; margin-bottom: .35rem; }
+.input-row, .downloads { display: flex; flex-wrap: wrap; gap: .65rem; }
+input, button {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #74797e;
+  border-radius: .5rem;
+  padding: .6rem .85rem;
+}
+input { min-width: 0; width: 12rem; flex: 1 1 16rem; background: #24272a; }
+input::placeholder { color: #abb0b5; }
+button { background: #24272a; cursor: pointer; }
+#load, [aria-pressed="true"] { color: #181c15; background: #d9f59d; border-color: #d9f59d; }
+:focus-visible { outline: 3px solid #d9f59d; outline-offset: 3px; }
+#status { color: #d0d5d8; }
+ol { padding-left: 2rem; }
+li { padding: .4rem .25rem; border-bottom: 1px solid #41464a; overflow-wrap: anywhere; }
+h2 { overflow-wrap: anywhere; }
