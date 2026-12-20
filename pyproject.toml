@@ -1,0 +1,40 @@
+[project]
+name = "yandex-music-playlist-exporter"
+version = "0.1.0"
+description = "Export Yandex Music playlist metadata and build M3U8 playlists for local files"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.18.5",
+    "mutagen>=1.48.1",
+    "orjson>=3.11.9",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.2",
+    "python-dotenv>=1.2.2",
+    "sqlalchemy>=2.0.51",
+    "typer>=0.27.1",
+    "yandex-music[async]>=3.0.0",
+]
+
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "PLC0415", "TCH"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["playlist_exporter"]
+
+[dependency-groups]
+dev = [
+    "faker>=40.36.0",
+    "polyfactory>=3.3.0",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "ruff>=0.16.1",
+    "ty>=0.0.66",
+]
